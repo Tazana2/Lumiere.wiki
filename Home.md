@@ -35,7 +35,7 @@ Welcome to the Lumiere wiki!
 
 ## Activities
 1. [Team members](#team-members)
-2. [Product vision board](#product-vision-board)
+2. [Product vision](#Product-vision.md)
 3. [Information Gathering](#information-gathering)
 4. [Project References](#project-references)
 5. [Functional Requirements](#functional-requirements)
@@ -43,3 +43,4 @@ Welcome to the Lumiere wiki!
 7. [Elevator Pitch](#elevator-pitch)
 8. [High Level Diagram](#high-level-diagram)
 9. [UI Kit Activity](#ui-kit-activity)
+1
