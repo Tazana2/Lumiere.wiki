@@ -35,7 +35,7 @@ Welcome to the Lumiere wiki!
 
 ## Activities
 1. [Team members](#team-members)
-2. [Product vision](#Product-Vision.md)
+2. [Product vision](#Product-Vision)
 3. [Information Gathering](#information-gathering)
 4. [Project References](#project-references)
 5. [Functional Requirements](#functional-requirements)
