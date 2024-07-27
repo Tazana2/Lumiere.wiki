@@ -1,5 +1,11 @@
 # Product Vision
 
+Lumiere is a product for LSC (Colombian Sign Language) learners, beginners, and enthusiasts who want to improve their basic foundations in an interactive and easy way. It is a web application that serves as an interactive online learning platform, using computer vision algorithms and storytelling to enhance the learning process through practice and rewards.
+
+Unlike a face-to-face course, our product allows users to access lessons at any time, practice, and learn new aspects of LSC at their own convenience, while receiving real-time feedback from a machine that evaluates their signs.
+
+### Product Vision Board
+
 | Objetive group                                                                                            | Needs                                                                                                                                 | Product                                                                                                                                                   | Business goal                                                                                                                                               |
 |-----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | LSC learners, beginners, LSC enthusiasts, individuals inrerested in learningLSC, educational intitutions. | Easy access to lessons at any time, real-time feedback on sings, integration of interactive practices through games and storytelling. | Interactive web application, use of computer vision algorithms to evaluate sings, lessons structured with storytelling to enhance retention and learning. | Expand access to LSC learning, develop a recognized brand in the field of LSC learning, create a new revenue stream through subscriptions or product sales. |
