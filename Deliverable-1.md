@@ -30,7 +30,8 @@ The purpose of Lumiere will be to provide an accessible and interactive web plat
 Software Product(s):
 Lumiere: Interactive Online Web Platform for Learning Colombian Sign Language (LSC)
 
-What the Software Product(s) will Do:
+What the Software Product(s) will do:
+
 Provide a user-friendly web interface for learning LSC.
 Offer interactive lessons and tutorials on various LSC signs.
 Utilize computer vision and machine learning algorithms to analyze user sign performance.
@@ -48,6 +49,7 @@ Offer an engaging and interactive learning experience.
 Provide accurate, real-time feedback to enhance learning outcomes.
 
 Objectives:
+
 To create a comprehensive learning platform for LSC.
 To develop robust algorithms for accurate sign detection and feedback.
 To foster a supportive community for LSC learners.
@@ -59,7 +61,7 @@ To increase the number of proficient LSC users.
 To reduce the communication barrier for deaf individuals.
 To continuously improve the software through user feedback and technological advancements.
 
-d) Consistency with Higher-Level Specifications:
+Consistency with Higher-Level Specifications:
 
 The Lumiere project will align with broader educational technology goals of promoting accessibility, inclusivity, and interactive learning. It will support the objective of integrating advanced technologies like computer vision and machine learning into educational tools to enhance learning experiences and outcomes.
 
