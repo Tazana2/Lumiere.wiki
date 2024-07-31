@@ -24,14 +24,44 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-The purpose of the Lumiere project is to develop a web application that facilitates the learning of Colombian Sign Language (LSC) for beginners and enthusiasts. The application aims to provide an interactive and engaging platform using computer vision algorithms and storytelling to enhance the learning process.
+The purpose of Lumiere will be to provide an accessible and interactive web platform for learning Colombian Sign Language (LSC). This software will aim to bridge the communication gap between the hearing and the deaf communities by offering a comprehensive and engaging tool for learning and practicing LSC in an easy way. Lumiere will leverage computer vision and machine learning algorithms to offer real-time feedback to users, ensuring they correctly perform the signs. This will enhance the learning experience and improve the accuracy and confidence of the users in using LSC. 
 
 ### 1.2 Scope
-Lumiere is an educational web application designed to teach LSC. The scope includes:
-- Developing user-friendly interfaces for lesson access and practice.
-- Implementing real-time feedback using computer vision to evaluate user performance.
-- Providing a storytelling mode for immersive learning.
-- Ensuring users can track their progress and earn rewards.
+Software Product(s):
+Lumiere: Interactive Online Web Platform for Learning Colombian Sign Language (LSC)
+
+What the Software Product(s) will Do:
+Provide a user-friendly web interface for learning LSC.
+Offer interactive lessons and tutorials on various LSC signs.
+Utilize computer vision and machine learning algorithms to analyze user sign performance.
+Give real-time feedback to users on the accuracy of their signs.
+Track user progress and offer personalized learning paths.
+Include a community feature for users to practice with peers and native signers.
+
+Application of the Software Being Specified:
+
+Relevant Benefits:
+
+Improve accessibility to LSC learning resources.
+Encourage inclusive communication between hearing and deaf communities.
+Offer an engaging and interactive learning experience.
+Provide accurate, real-time feedback to enhance learning outcomes.
+
+Objectives:
+To create a comprehensive learning platform for LSC.
+To develop robust algorithms for accurate sign detection and feedback.
+To foster a supportive community for LSC learners.
+To create a quick and easy way to learn LSC
+
+Goals:
+
+To increase the number of proficient LSC users.
+To reduce the communication barrier for deaf individuals.
+To continuously improve the software through user feedback and technological advancements.
+
+d) Consistency with Higher-Level Specifications:
+
+The Lumiere project will align with broader educational technology goals of promoting accessibility, inclusivity, and interactive learning. It will support the objective of integrating advanced technologies like computer vision and machine learning into educational tools to enhance learning experiences and outcomes.
 
 ### 1.3 Product Overview
 
