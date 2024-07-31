@@ -138,7 +138,7 @@ The target users are beginners and enthusiasts of Colombian Sign Language, rangi
 5. The design should be visually appealing and engaging.
 
 ### 3.4 Performance requirements
-1. The system should handle at least 1000 concurrent users.
+1. The system should handle at least 100 concurrent users.
 2. Feedback on user performance should be provided within 2 seconds.
 3. The application should load within 5 seconds on standard internet connections.
 4. The system should support real-time video processing for sign language evaluation.
