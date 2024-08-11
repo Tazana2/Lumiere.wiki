@@ -160,5 +160,7 @@ The target users are beginners and enthusiasts of Colombian Sign Language, rangi
 
 ## 4. Video
 
+https://www.youtube.com/watch?v=66kPSjL9nlU
+
 ## 5. Project management
 
