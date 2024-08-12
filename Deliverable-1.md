@@ -97,6 +97,16 @@ The target users are beginners and enthusiasts of Colombian Sign Language, rangi
 ## 2. References
 - ISO/IEC/IEEE 29148:2011 - Requirements specification template.
 - ResearchGate document: Towards a new template for the specification of requirements in semi-structured natural language.
+- Basic LCS dictionary. https://www.insor.gov.co/descargar/diccionario_basico_completo.pdf
+- Django. https://www.djangoproject.com
+- React. https://es.react.dev
+- Tensorflow. https://www.tensorflow.org/?hl=es-419
+- OpenCV. https://opencv.org
+- MediaPipe. https://ai.google.dev/edge/mediapipe/solutions/guide?hl=es-419
+- NumPy. https://numpy.org
+- Pandas. https://pandas.pydata.org
+- GSAP. https://gsap.com
+- ChatGPT. https://chatgpt.com
 
 ## 3. Specific requirements
 
