@@ -31,5 +31,5 @@ Welcome to the Lumiere wiki!
 1. [Retrospective 1](#retrospective-1)
 
 ## Activities
-1. [Team members](#team-members)
+1. [Team members](team-members)
 2. [Product vision](Product-Vision)
