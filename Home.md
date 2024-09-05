@@ -4,7 +4,7 @@ Welcome to the Lumiere wiki!
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable-1)
-2. [Deliverable 2: Solution design and Functionality preview](#deliverable-2-solution-design-and-functionality-preview)
+2. [Deliverable 2: Solution design and Functionality preview](Deliverable-2)
 3. [Deliverable 3: MVP](#deliverable-3-mvp)
 4. [Deliverable 4: MVP + Documentation](#deliverable-4-mvp--documentation)
 
@@ -31,5 +31,5 @@ Welcome to the Lumiere wiki!
 1. [Retrospective 1](#retrospective-1)
 
 ## Activities
-1. [Team members](team-members)
+1. [Team members](Team-members)
 2. [Product vision](Product-Vision)
