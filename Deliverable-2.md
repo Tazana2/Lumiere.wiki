@@ -20,3 +20,10 @@
 
 ### 1.3 Data Model
 ![data_model](https://github.com/user-attachments/assets/c3b2e1ea-fa5b-4a21-ab5e-b057e14fa241)
+
+## 2. Mockups
+
+![Pairs](https://github.com/user-attachments/assets/f528b7c2-1dc2-4551-97a2-04a505f4378d)
+![Signs](https://github.com/user-attachments/assets/4aca76b0-2373-4208-892d-d0cafe3dbf20)
+![Story](https://github.com/user-attachments/assets/54606a35-2653-41f5-8acc-8a8e8e922deb)
+![Text](https://github.com/user-attachments/assets/df0f2c16-4ad1-4bc5-833e-0a131d9f23d3)
