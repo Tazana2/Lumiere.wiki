@@ -27,3 +27,10 @@
 ![Signs](https://github.com/user-attachments/assets/4aca76b0-2373-4208-892d-d0cafe3dbf20)
 ![Story](https://github.com/user-attachments/assets/54606a35-2653-41f5-8acc-8a8e8e922deb)
 ![Text](https://github.com/user-attachments/assets/df0f2c16-4ad1-4bc5-833e-0a131d9f23d3)
+
+## 4. Video
+
+`Hay que hacer el video y poner la URL`
+
+## 5. Project management
+
