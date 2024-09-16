@@ -33,8 +33,7 @@
 `This is the repository of Lumiere.`
 
 ## 4. Video
-
-`We need to make the video first`
+https://youtu.be/ynW-lG1nVso
 
 ## 5. Project management
 
