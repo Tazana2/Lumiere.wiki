@@ -11,7 +11,7 @@ Welcome to the Lumiere wiki!
 ## Reports
 
 ### Weekly meetings
-1. [Weekly 1: 2024-07-26](weekly-1-2024-07-26)
+1. [Weekly 1: 2024-07-26](weekly-1-2024-01-30)
 2. [Weekly 2: 2024-08-02](weekly-2-2024-02-07)
 3. [Weekly 3: 2024-08-09](weekly-3-2024-02-12)
 4. [Weekly 4: 2024-08-16](weekly-4-2024-02-22)
