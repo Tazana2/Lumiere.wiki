@@ -18,11 +18,11 @@
 
 ### 1.1 Deployment Diagram
 
-![IS Diagrama de despliegue](https://github.com/user-attachments/assets/56ca17d5-5280-40fa-8286-91f97508777f)
+![IS Diagrama de despliegue(1)](https://github.com/user-attachments/assets/0f6281fd-38a9-4a8b-bddd-9eb55c3efc05)
 
 ### 1.2 Component Diagram
 
-![IS Diagrama de componentes](https://github.com/user-attachments/assets/f58f8393-7da4-47ac-b29b-89416bdfcc7f)
+![IS Diagrama de componentes(1)](https://github.com/user-attachments/assets/6922469a-c81f-425a-a196-2274dce19c25)
 
 ### 1.3 Data Model
 
