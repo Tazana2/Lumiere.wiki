@@ -26,6 +26,7 @@
 
 ### 1.3 Data Model
 
+![data_model](https://github.com/user-attachments/assets/8c37760c-9487-48cd-8972-2bad2403926f)
 
 ## 2. Corporate Image
 
