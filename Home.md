@@ -5,7 +5,7 @@ Welcome to the Lumiere wiki!
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable-1)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverable-2)
-3. [Deliverable 3: MVP](#deliverable-3-mvp)
+3. [Deliverable 3: MVP](deliverable-3-mvp)
 4. [Deliverable 4: MVP + Documentation](#deliverable-4-mvp--documentation)
 
 ## Reports
