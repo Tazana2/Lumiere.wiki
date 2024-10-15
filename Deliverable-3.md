@@ -1,4 +1,4 @@
-# Deliverable 2: Solution design and Functionality preview
+# Deliverable 3: MVP
 
 ## Table of Contents
 1. [Architecture and Data](#1-architecture-and-data)
@@ -18,6 +18,7 @@
 
 ### 1.1 Deployment Diagram
 
+![IS Diagrama de despliegue](https://github.com/user-attachments/assets/56ca17d5-5280-40fa-8286-91f97508777f)
 
 ### 1.2 Component Diagram
 
