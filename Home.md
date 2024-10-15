@@ -21,11 +21,11 @@ Welcome to the Lumiere wiki!
 8. [Weekly 8: 2024-09-13](weekly-8-2024-03-19)
 9. [Weekly 9: 2024-09-20](weekly-9-2024-04-04)
 10. [Weekly 10: 2024-09-27](weekly-10-2024-04-11)
-11. [Weekly 11: 2024-10-04](#weekly-11-2024-04-16)
-12. [Weekly 12: 2024-10-11](#weekly-12-2024-04-23)
-13. [Weekly 13: 2024-10-18](#weekly-13-2024-04-28)
-14. [Weekly 14: 2024-10-25](#weekly-14-2024-05-07)
-15. [Weekly 15: 2024-11-01](#weekly-15-2024-05-14)
+11. [Weekly 11: 2024-10-04](weekly-11-2024-04-16)
+12. [Weekly 12: 2024-10-11](weekly-12-2024-04-23)
+13. [Weekly 13: 2024-10-18](weekly-13-2024-04-28)
+14. [Weekly 14: 2024-10-25](weekly-14-2024-05-07)
+15. [Weekly 15: 2024-11-01](weekly-15-2024-05-14)
 
 ### Retrospective
 1. [Retrospective 1](retrospective‐1)
