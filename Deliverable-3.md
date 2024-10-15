@@ -21,6 +21,7 @@
 
 ### 1.2 Component Diagram
 
+![IS Diagrama de componentes](https://github.com/user-attachments/assets/f58f8393-7da4-47ac-b29b-89416bdfcc7f)
 
 ### 1.3 Data Model
 
