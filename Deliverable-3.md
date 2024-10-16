@@ -30,9 +30,9 @@
 
 ## 2. Corporate Image
 
-# Slogan
+# Eslogan
 
-Aprender LSC nunca fue tan fácil.
+## Aprender LSC nunca fue tan fácil.
 
 ![image](https://github.com/user-attachments/assets/7a1b9aac-23b3-4164-bd0a-c2685dba8798)
 
