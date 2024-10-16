@@ -30,7 +30,7 @@
 
 ## 2. Corporate Image
 
-# Eslogan
+# Slogan
 
 ## Aprender LSC nunca fue tan fácil.
 
@@ -62,10 +62,36 @@
 
 ### 5.1. Backlog
 
+![image](https://github.com/user-attachments/assets/347fa39f-eadd-4d27-a7bd-b15f474f3469)
+
 
 ### 5.2. Weekly meetings
 
+The weeklys are up to date on the wiki.
 
 ### 5.3. Retrospective
 
+## What should we continue to do?
+
+We should continue:
+
+* Maintain the pace of work to keep the project on track.
+* Maintain good communication between team members.
+
+## What should we start doing?
+
+We should start:
+
+* Make some progress in the project every day.
+* Train our machine learning model with more signs, to create more exercises.
+* Fix bugs and improve the performance of the web.
+* Getting creative with the lessons to make them interesting and entertaining.
+
+## What should we stop doing?
+
+We should stop:
+
+* Managing time poorly due to other responsibilities external to the project.
+
 ## 6. Sprint review
+
