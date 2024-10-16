@@ -30,6 +30,12 @@
 
 ## 2. Corporate Image
 
+# Slogan
+
+Aprender LSC nunca fue tan fácil.
+
+![image](https://github.com/user-attachments/assets/7a1b9aac-23b3-4164-bd0a-c2685dba8798)
+
 # Logo
 
 ![4](https://github.com/user-attachments/assets/8e3689f4-018e-4a07-8e33-4adb1506bff7)
