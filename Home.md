@@ -29,7 +29,8 @@ Welcome to the Lumiere wiki!
 
 ### Retrospective
 1. [Retrospective 1](retrospective‐1)
-1. [Retrospective 2](retrospective‐2)
+2. [Retrospective 2](retrospective‐2)
+3. [Retrospective 3](retrospective-3)
 
 ## Activities
 1. [Team members](Team-members)
