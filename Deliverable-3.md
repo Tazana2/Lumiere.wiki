@@ -30,16 +30,16 @@
 
 ## 2. Corporate Image
 
-Logo
+# Logo
 
 ![4](https://github.com/user-attachments/assets/8e3689f4-018e-4a07-8e33-4adb1506bff7)
 ![2](https://github.com/user-attachments/assets/e5e2c9f2-612b-418c-bf03-7b2c3350062d)
 
-Icon
+# Icon
 
 ![3](https://github.com/user-attachments/assets/47f97731-278f-4936-9ea9-4ec12f50458d)
 
-Banner
+# Banner
 
 ![5](https://github.com/user-attachments/assets/4acfa39d-92f7-47c8-9db7-b6a58f432da3)
 ![1](https://github.com/user-attachments/assets/a8324d88-aff8-4c50-b05b-f5a584f98fee)
