@@ -28,9 +28,9 @@ Welcome to the Lumiere wiki!
 15. [Weekly 15: 2024-11-01](weekly-15-2024-05-14)
 
 ### Retrospective
-1. [Retrospective 1](Retrospective‐1)
-2. [Retrospective 2](Retrospective‐2)
-3. [Retrospective 3](Retrospective-3)
+1. [Retrospective 1](Retrospective 1)
+2. [Retrospective 2](Retrospective 2)
+3. [Retrospective 3](Retrospective 3)
 
 ## Activities
 1. [Team members](Team-members)
