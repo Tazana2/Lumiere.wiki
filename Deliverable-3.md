@@ -56,6 +56,7 @@
 `This is the repository of Lumiere.`
 
 ## 4. Video
+https://youtu.be/2_8p_fWt9To?si=2aelOSEb_aN-NuDu
 
 
 ## 5. Project management
