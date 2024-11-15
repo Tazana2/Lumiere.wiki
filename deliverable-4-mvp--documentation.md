@@ -47,6 +47,8 @@
 
 ## 4. Usability analysis
 
+![image](https://github.com/user-attachments/assets/1c22a30f-f58a-4470-806f-e594f7f83fad)
+
 ## 5. Future Work
 
 We believe that Lumiere's functionality is complete. We could add learning incentives such as a streak feature. Additionally, beyond functionalities, our platform would need more modules and lessons to be fully complete.
