@@ -25,7 +25,7 @@
 
 ## 2. Infographic
 
-![Infographic](https://github.com/user-attachments/assets/61835140-46da-4d1e-9f8b-3070467feba5)
+![Infographic](https://github.com/user-attachments/assets/3d58df90-c9ec-4329-a7c5-398ca697448f)
 
 
 
