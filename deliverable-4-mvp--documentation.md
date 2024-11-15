@@ -49,6 +49,8 @@
 
 ## 5. Future Work
 
+We believe that Lumiere's functionality is complete. We could add learning incentives such as a streak feature. Additionally, beyond functionalities, our platform would need more modules and lessons to be fully complete.
+
 ## 6. Reposity
 `This is the repository of Lumiere.`
 
