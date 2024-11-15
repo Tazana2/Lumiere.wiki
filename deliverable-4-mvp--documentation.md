@@ -58,8 +58,7 @@
 
 ### 8.1. Backlog
 
-![image](https://github.com/user-attachments/assets/347fa39f-eadd-4d27-a7bd-b15f474f3469)
-
+![Backlog](https://github.com/user-attachments/assets/7691ecb9-5209-4a3d-94cb-89bce602f7f6)
 
 ### 8.2. Weekly meetings
 
