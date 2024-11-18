@@ -58,6 +58,8 @@ We believe that Lumiere's functionality is complete. We could add learning incen
 
 ## 7. Video
 
+https://youtu.be/zjODdb1VxU4
+
 ## 8. Project management
 
 ### 8.1. Backlog
